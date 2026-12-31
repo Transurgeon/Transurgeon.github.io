@@ -4,7 +4,7 @@ tags: Journey Optimization
 ---
 
 This is my personal reflection on [how to do great work](https://paulgraham.com/greatwork.html) by [Paul Graham](https://paulgraham.com/index.html).
-I read this essay after working on [DNLP](https://web.stanford.edu/~boyd/papers/dnlp.html)  during a visit in Stephen Boyd's group at Stanford.
+I read this essay after working on [DNLP](https://web.stanford.edu/~boyd/papers/dnlp.html) during a visit in Stephen Boyd's group at Stanford.
 I could relate to a lot of things that Paul highlights in his essay and wanted to share these reflections.
 
 ### What to work on
