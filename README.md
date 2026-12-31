@@ -70,4 +70,11 @@ Add an entry to `src/data/papers.yaml` or `src/data/talks.yaml`. The fields are 
 
 Every push to `master` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages. In the repo settings, **Pages → Source** must be set to **GitHub Actions**, and the custom domain is set under **Pages → Custom domain** (the `CNAME` file is ignored for Actions deployments).
 
+If the separate **pages build and deployment** workflow fails with invalid YAML
+front matter in `.astro` files, Pages is still building the source branch with
+Jekyll. Under **Settings → Pages → Build and deployment**, change **Source**
+from **Deploy from a branch** to **GitHub Actions**. The Astro workflow above
+will then be the only deployment workflow; do not use `.nojekyll` to publish the
+unbuilt source.
+
 Pull requests (including Dependabot's monthly dependency updates, see `.github/dependabot.yml`) are built but not deployed, so a red check means the update broke the build.
